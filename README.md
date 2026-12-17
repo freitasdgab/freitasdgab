@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou Gabriele 👋</h1>
+<h1 align="center">Hello, I am Gabriele 👋</h1>
 
 <p align="center">
   <a href="https://github.com/freitasdgab">
@@ -20,15 +20,15 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN/" target="_blank">
+  <a href="https://www.linkedin.com/in/gab-santos-83ba48384/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 
-  <a href="mailto:gabsantosbag@gmail.com">
+  <a href="mailto:gabrielefr3itas@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 
-  <a href="https://wa.me/55SEUNUMERO" target="_blank">
+  <a href="https://wa.me/5548998555818" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
 </p>
