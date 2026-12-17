@@ -1,4 +1,4 @@
-<h1 align="center">Hello, I am Gabriele 👋</h1>
+<h1 align="center"> 🤝 Hello, I am Gabriele 👋</h1>
 
 <p align="center">
   <a href="https://github.com/freitasdgab">
